@@ -1,0 +1,11 @@
+store_id,store_name,city,state,region
+STORE-0,Store 0,Chicago,MA,South
+STORE-1,Store 1,Chicago,IL,North
+STORE-2,Store 2,Austin,MA,North
+STORE-3,Store 3,Boston,IL,South
+STORE-4,Store 4,Chicago,MA,North
+STORE-5,Store 5,Chicago,MA,South
+STORE-6,Store 6,Austin,MA,South
+STORE-7,Store 7,Austin,TX,South
+STORE-8,Store 8,Chicago,IL,South
+STORE-9,Store 9,Chicago,MA,South

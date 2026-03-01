@@ -1,0 +1,501 @@
+product_id,product_name,department,category,regular_price,package_type,fat_content
+SKU-10000,Bread Item 0,Bakery,Bread,15.09,Box,Regular
+SKU-10001,Ice Cream Item 1,Frozen Foods,Ice Cream,13.86,Bottle,Regular
+SKU-10002,Biscuits Item 2,Snacks,Biscuits,1.6,Box,Regular
+SKU-10003,Ice Cream Item 3,Frozen Foods,Ice Cream,11.66,Bottle,Non Fat
+SKU-10004,Biscuits Item 4,Snacks,Biscuits,5.19,Bottle,Low Fat
+SKU-10005,Bread Item 5,Bakery,Bread,14.26,Bag,Low Fat
+SKU-10006,Ice Cream Item 6,Frozen Foods,Ice Cream,19.19,Bag,Regular
+SKU-10007,Cakes Item 7,Bakery,Cakes,2.84,Bag,Non Fat
+SKU-10008,Milk Item 8,Dairy,Milk,14.86,Bottle,Regular
+SKU-10009,Fruits Item 9,Produce,Fruits,11.49,Bottle,Non Fat
+SKU-10010,Milk Item 10,Dairy,Milk,14.39,Box,Non Fat
+SKU-10011,Frozen Veg Item 11,Frozen Foods,Frozen Veg,19.72,Box,Regular
+SKU-10012,Vegetables Item 12,Produce,Vegetables,9.61,Bag,Regular
+SKU-10013,Cheese Item 13,Dairy,Cheese,4.98,Bag,Non Fat
+SKU-10014,Bread Item 14,Bakery,Bread,11.15,Box,Regular
+SKU-10015,Vegetables Item 15,Produce,Vegetables,6.13,Bottle,Non Fat
+SKU-10016,Chips Item 16,Snacks,Chips,14.01,Box,Regular
+SKU-10017,Cakes Item 17,Bakery,Cakes,8.62,Box,Regular
+SKU-10018,Biscuits Item 18,Snacks,Biscuits,5.04,Bag,Low Fat
+SKU-10019,Fruits Item 19,Produce,Fruits,6.03,Box,Non Fat
+SKU-10020,Biscuits Item 20,Snacks,Biscuits,15.19,Bag,Non Fat
+SKU-10021,Vegetables Item 21,Produce,Vegetables,5.17,Box,Non Fat
+SKU-10022,Fruits Item 22,Produce,Fruits,15.36,Box,Regular
+SKU-10023,Frozen Veg Item 23,Frozen Foods,Frozen Veg,12.33,Bag,Low Fat
+SKU-10024,Biscuits Item 24,Snacks,Biscuits,11.05,Bottle,Regular
+SKU-10025,Cakes Item 25,Bakery,Cakes,15.6,Bag,Regular
+SKU-10026,Cheese Item 26,Dairy,Cheese,4.0,Box,Non Fat
+SKU-10027,Milk Item 27,Dairy,Milk,10.65,Box,Non Fat
+SKU-10028,Milk Item 28,Dairy,Milk,3.9,Box,Non Fat
+SKU-10029,Chips Item 29,Snacks,Chips,12.38,Bag,Regular
+SKU-10030,Cakes Item 30,Bakery,Cakes,17.7,Bag,Regular
+SKU-10031,Bread Item 31,Bakery,Bread,17.68,Box,Regular
+SKU-10032,Fruits Item 32,Produce,Fruits,19.58,Bottle,Regular
+SKU-10033,Frozen Veg Item 33,Frozen Foods,Frozen Veg,18.99,Box,Low Fat
+SKU-10034,Biscuits Item 34,Snacks,Biscuits,19.32,Bottle,Non Fat
+SKU-10035,Frozen Veg Item 35,Frozen Foods,Frozen Veg,8.58,Bottle,Non Fat
+SKU-10036,Cheese Item 36,Dairy,Cheese,18.09,Bag,Regular
+SKU-10037,Ice Cream Item 37,Frozen Foods,Ice Cream,2.22,Box,Non Fat
+SKU-10038,Chips Item 38,Snacks,Chips,12.18,Box,Regular
+SKU-10039,Bread Item 39,Bakery,Bread,2.28,Box,Low Fat
+SKU-10040,Bread Item 40,Bakery,Bread,6.29,Bag,Regular
+SKU-10041,Chips Item 41,Snacks,Chips,14.74,Bottle,Non Fat
+SKU-10042,Fruits Item 42,Produce,Fruits,15.91,Bag,Regular
+SKU-10043,Bread Item 43,Bakery,Bread,13.52,Bag,Low Fat
+SKU-10044,Vegetables Item 44,Produce,Vegetables,17.41,Box,Non Fat
+SKU-10045,Bread Item 45,Bakery,Bread,8.65,Bag,Regular
+SKU-10046,Ice Cream Item 46,Frozen Foods,Ice Cream,4.61,Bag,Regular
+SKU-10047,Fruits Item 47,Produce,Fruits,6.29,Box,Regular
+SKU-10048,Fruits Item 48,Produce,Fruits,1.96,Bottle,Regular
+SKU-10049,Bread Item 49,Bakery,Bread,4.16,Bag,Low Fat
+SKU-10050,Frozen Veg Item 50,Frozen Foods,Frozen Veg,18.15,Box,Low Fat
+SKU-10051,Cakes Item 51,Bakery,Cakes,6.04,Bag,Low Fat
+SKU-10052,Vegetables Item 52,Produce,Vegetables,3.94,Bag,Regular
+SKU-10053,Bread Item 53,Bakery,Bread,15.21,Box,Regular
+SKU-10054,Biscuits Item 54,Snacks,Biscuits,10.55,Bottle,Regular
+SKU-10055,Bread Item 55,Bakery,Bread,17.18,Box,Non Fat
+SKU-10056,Bread Item 56,Bakery,Bread,8.67,Bottle,Regular
+SKU-10057,Chips Item 57,Snacks,Chips,12.77,Bag,Non Fat
+SKU-10058,Biscuits Item 58,Snacks,Biscuits,18.76,Box,Non Fat
+SKU-10059,Milk Item 59,Dairy,Milk,6.05,Box,Non Fat
+SKU-10060,Cheese Item 60,Dairy,Cheese,7.01,Box,Regular
+SKU-10061,Fruits Item 61,Produce,Fruits,2.39,Box,Non Fat
+SKU-10062,Milk Item 62,Dairy,Milk,18.73,Box,Regular
+SKU-10063,Cheese Item 63,Dairy,Cheese,4.0,Bottle,Non Fat
+SKU-10064,Milk Item 64,Dairy,Milk,13.69,Bottle,Low Fat
+SKU-10065,Bread Item 65,Bakery,Bread,6.02,Box,Non Fat
+SKU-10066,Chips Item 66,Snacks,Chips,6.17,Bottle,Regular
+SKU-10067,Milk Item 67,Dairy,Milk,14.06,Bag,Non Fat
+SKU-10068,Vegetables Item 68,Produce,Vegetables,18.2,Box,Regular
+SKU-10069,Vegetables Item 69,Produce,Vegetables,1.84,Bag,Regular
+SKU-10070,Milk Item 70,Dairy,Milk,15.08,Bottle,Non Fat
+SKU-10071,Fruits Item 71,Produce,Fruits,3.13,Bottle,Regular
+SKU-10072,Chips Item 72,Snacks,Chips,16.86,Bottle,Non Fat
+SKU-10073,Frozen Veg Item 73,Frozen Foods,Frozen Veg,3.42,Bag,Low Fat
+SKU-10074,Cakes Item 74,Bakery,Cakes,4.99,Box,Non Fat
+SKU-10075,Cakes Item 75,Bakery,Cakes,15.82,Bag,Non Fat
+SKU-10076,Ice Cream Item 76,Frozen Foods,Ice Cream,17.43,Box,Low Fat
+SKU-10077,Bread Item 77,Bakery,Bread,14.99,Bag,Low Fat
+SKU-10078,Frozen Veg Item 78,Frozen Foods,Frozen Veg,4.02,Bottle,Regular
+SKU-10079,Fruits Item 79,Produce,Fruits,17.31,Box,Regular
+SKU-10080,Vegetables Item 80,Produce,Vegetables,6.8,Box,Regular
+SKU-10081,Bread Item 81,Bakery,Bread,8.57,Bag,Regular
+SKU-10082,Cheese Item 82,Dairy,Cheese,13.19,Bag,Non Fat
+SKU-10083,Biscuits Item 83,Snacks,Biscuits,18.85,Box,Low Fat
+SKU-10084,Frozen Veg Item 84,Frozen Foods,Frozen Veg,1.73,Bottle,Low Fat
+SKU-10085,Cheese Item 85,Dairy,Cheese,9.29,Bottle,Regular
+SKU-10086,Fruits Item 86,Produce,Fruits,5.84,Bottle,Low Fat
+SKU-10087,Bread Item 87,Bakery,Bread,7.92,Box,Non Fat
+SKU-10088,Cheese Item 88,Dairy,Cheese,13.6,Box,Non Fat
+SKU-10089,Cheese Item 89,Dairy,Cheese,13.67,Bag,Low Fat
+SKU-10090,Milk Item 90,Dairy,Milk,4.64,Bottle,Low Fat
+SKU-10091,Frozen Veg Item 91,Frozen Foods,Frozen Veg,8.72,Box,Low Fat
+SKU-10092,Milk Item 92,Dairy,Milk,9.17,Bottle,Non Fat
+SKU-10093,Cheese Item 93,Dairy,Cheese,9.39,Bottle,Regular
+SKU-10094,Biscuits Item 94,Snacks,Biscuits,16.08,Bottle,Regular
+SKU-10095,Cakes Item 95,Bakery,Cakes,10.79,Bottle,Non Fat
+SKU-10096,Milk Item 96,Dairy,Milk,16.55,Box,Non Fat
+SKU-10097,Milk Item 97,Dairy,Milk,16.32,Box,Regular
+SKU-10098,Bread Item 98,Bakery,Bread,19.69,Bottle,Regular
+SKU-10099,Vegetables Item 99,Produce,Vegetables,17.84,Bottle,Regular
+SKU-10100,Vegetables Item 100,Produce,Vegetables,8.59,Box,Non Fat
+SKU-10101,Bread Item 101,Bakery,Bread,15.79,Box,Regular
+SKU-10102,Biscuits Item 102,Snacks,Biscuits,1.95,Box,Regular
+SKU-10103,Fruits Item 103,Produce,Fruits,16.23,Bottle,Non Fat
+SKU-10104,Biscuits Item 104,Snacks,Biscuits,19.05,Bag,Non Fat
+SKU-10105,Biscuits Item 105,Snacks,Biscuits,16.78,Bottle,Low Fat
+SKU-10106,Frozen Veg Item 106,Frozen Foods,Frozen Veg,9.55,Box,Non Fat
+SKU-10107,Cheese Item 107,Dairy,Cheese,12.91,Bag,Low Fat
+SKU-10108,Cakes Item 108,Bakery,Cakes,5.46,Bag,Low Fat
+SKU-10109,Chips Item 109,Snacks,Chips,3.63,Box,Low Fat
+SKU-10110,Ice Cream Item 110,Frozen Foods,Ice Cream,2.22,Bag,Low Fat
+SKU-10111,Biscuits Item 111,Snacks,Biscuits,8.9,Box,Low Fat
+SKU-10112,Fruits Item 112,Produce,Fruits,17.28,Bottle,Low Fat
+SKU-10113,Fruits Item 113,Produce,Fruits,18.91,Bag,Low Fat
+SKU-10114,Fruits Item 114,Produce,Fruits,10.28,Bag,Low Fat
+SKU-10115,Fruits Item 115,Produce,Fruits,8.39,Bottle,Non Fat
+SKU-10116,Fruits Item 116,Produce,Fruits,16.97,Box,Non Fat
+SKU-10117,Chips Item 117,Snacks,Chips,18.23,Bottle,Non Fat
+SKU-10118,Bread Item 118,Bakery,Bread,13.21,Box,Low Fat
+SKU-10119,Ice Cream Item 119,Frozen Foods,Ice Cream,5.94,Bag,Regular
+SKU-10120,Vegetables Item 120,Produce,Vegetables,7.41,Bag,Low Fat
+SKU-10121,Vegetables Item 121,Produce,Vegetables,16.86,Bag,Regular
+SKU-10122,Chips Item 122,Snacks,Chips,20.0,Bag,Regular
+SKU-10123,Bread Item 123,Bakery,Bread,15.33,Box,Regular
+SKU-10124,Bread Item 124,Bakery,Bread,5.53,Bag,Non Fat
+SKU-10125,Bread Item 125,Bakery,Bread,9.84,Bag,Low Fat
+SKU-10126,Ice Cream Item 126,Frozen Foods,Ice Cream,15.78,Box,Low Fat
+SKU-10127,Bread Item 127,Bakery,Bread,18.65,Bottle,Non Fat
+SKU-10128,Vegetables Item 128,Produce,Vegetables,18.89,Box,Regular
+SKU-10129,Chips Item 129,Snacks,Chips,2.94,Bag,Non Fat
+SKU-10130,Chips Item 130,Snacks,Chips,16.13,Bottle,Regular
+SKU-10131,Cheese Item 131,Dairy,Cheese,13.57,Box,Non Fat
+SKU-10132,Milk Item 132,Dairy,Milk,17.14,Bag,Regular
+SKU-10133,Vegetables Item 133,Produce,Vegetables,13.08,Bag,Non Fat
+SKU-10134,Frozen Veg Item 134,Frozen Foods,Frozen Veg,4.35,Bottle,Non Fat
+SKU-10135,Cheese Item 135,Dairy,Cheese,9.83,Bottle,Non Fat
+SKU-10136,Cheese Item 136,Dairy,Cheese,17.18,Box,Low Fat
+SKU-10137,Fruits Item 137,Produce,Fruits,15.26,Bottle,Non Fat
+SKU-10138,Vegetables Item 138,Produce,Vegetables,1.55,Bag,Regular
+SKU-10139,Fruits Item 139,Produce,Fruits,7.74,Bag,Low Fat
+SKU-10140,Cheese Item 140,Dairy,Cheese,11.56,Bottle,Regular
+SKU-10141,Bread Item 141,Bakery,Bread,14.68,Bag,Non Fat
+SKU-10142,Frozen Veg Item 142,Frozen Foods,Frozen Veg,13.27,Bag,Low Fat
+SKU-10143,Bread Item 143,Bakery,Bread,6.59,Bag,Non Fat
+SKU-10144,Frozen Veg Item 144,Frozen Foods,Frozen Veg,13.62,Bag,Low Fat
+SKU-10145,Biscuits Item 145,Snacks,Biscuits,9.08,Bottle,Non Fat
+SKU-10146,Cheese Item 146,Dairy,Cheese,14.35,Bag,Low Fat
+SKU-10147,Milk Item 147,Dairy,Milk,3.29,Box,Low Fat
+SKU-10148,Bread Item 148,Bakery,Bread,4.64,Bottle,Low Fat
+SKU-10149,Cheese Item 149,Dairy,Cheese,19.63,Box,Low Fat
+SKU-10150,Frozen Veg Item 150,Frozen Foods,Frozen Veg,4.41,Box,Non Fat
+SKU-10151,Chips Item 151,Snacks,Chips,6.21,Box,Non Fat
+SKU-10152,Milk Item 152,Dairy,Milk,13.12,Bag,Regular
+SKU-10153,Cakes Item 153,Bakery,Cakes,9.92,Bag,Low Fat
+SKU-10154,Ice Cream Item 154,Frozen Foods,Ice Cream,5.8,Bag,Regular
+SKU-10155,Cakes Item 155,Bakery,Cakes,10.34,Bottle,Non Fat
+SKU-10156,Bread Item 156,Bakery,Bread,3.83,Bottle,Low Fat
+SKU-10157,Bread Item 157,Bakery,Bread,3.25,Bag,Non Fat
+SKU-10158,Chips Item 158,Snacks,Chips,15.74,Bag,Low Fat
+SKU-10159,Vegetables Item 159,Produce,Vegetables,17.34,Bag,Low Fat
+SKU-10160,Chips Item 160,Snacks,Chips,12.58,Bottle,Regular
+SKU-10161,Ice Cream Item 161,Frozen Foods,Ice Cream,6.03,Box,Regular
+SKU-10162,Ice Cream Item 162,Frozen Foods,Ice Cream,11.49,Box,Regular
+SKU-10163,Vegetables Item 163,Produce,Vegetables,14.1,Bag,Low Fat
+SKU-10164,Bread Item 164,Bakery,Bread,6.47,Bag,Non Fat
+SKU-10165,Fruits Item 165,Produce,Fruits,14.06,Bag,Non Fat
+SKU-10166,Chips Item 166,Snacks,Chips,9.08,Bottle,Regular
+SKU-10167,Frozen Veg Item 167,Frozen Foods,Frozen Veg,16.71,Box,Regular
+SKU-10168,Frozen Veg Item 168,Frozen Foods,Frozen Veg,12.31,Bottle,Low Fat
+SKU-10169,Fruits Item 169,Produce,Fruits,9.91,Bag,Non Fat
+SKU-10170,Vegetables Item 170,Produce,Vegetables,10.51,Bag,Low Fat
+SKU-10171,Bread Item 171,Bakery,Bread,17.9,Bottle,Low Fat
+SKU-10172,Biscuits Item 172,Snacks,Biscuits,1.49,Box,Non Fat
+SKU-10173,Chips Item 173,Snacks,Chips,19.99,Bottle,Low Fat
+SKU-10174,Chips Item 174,Snacks,Chips,15.5,Box,Low Fat
+SKU-10175,Biscuits Item 175,Snacks,Biscuits,18.41,Box,Non Fat
+SKU-10176,Vegetables Item 176,Produce,Vegetables,19.41,Bag,Low Fat
+SKU-10177,Vegetables Item 177,Produce,Vegetables,7.1,Box,Regular
+SKU-10178,Cheese Item 178,Dairy,Cheese,14.18,Bag,Non Fat
+SKU-10179,Fruits Item 179,Produce,Fruits,9.64,Bag,Low Fat
+SKU-10180,Milk Item 180,Dairy,Milk,19.43,Bag,Non Fat
+SKU-10181,Cakes Item 181,Bakery,Cakes,8.85,Box,Non Fat
+SKU-10182,Cheese Item 182,Dairy,Cheese,12.88,Box,Regular
+SKU-10183,Milk Item 183,Dairy,Milk,18.63,Bag,Non Fat
+SKU-10184,Fruits Item 184,Produce,Fruits,1.55,Bottle,Non Fat
+SKU-10185,Ice Cream Item 185,Frozen Foods,Ice Cream,6.9,Box,Non Fat
+SKU-10186,Fruits Item 186,Produce,Fruits,5.27,Box,Low Fat
+SKU-10187,Bread Item 187,Bakery,Bread,10.47,Bottle,Low Fat
+SKU-10188,Biscuits Item 188,Snacks,Biscuits,8.89,Bag,Low Fat
+SKU-10189,Frozen Veg Item 189,Frozen Foods,Frozen Veg,11.47,Bag,Regular
+SKU-10190,Chips Item 190,Snacks,Chips,17.42,Bag,Low Fat
+SKU-10191,Cheese Item 191,Dairy,Cheese,16.59,Bag,Non Fat
+SKU-10192,Cheese Item 192,Dairy,Cheese,17.44,Bag,Non Fat
+SKU-10193,Vegetables Item 193,Produce,Vegetables,7.32,Bottle,Low Fat
+SKU-10194,Vegetables Item 194,Produce,Vegetables,17.52,Bottle,Regular
+SKU-10195,Biscuits Item 195,Snacks,Biscuits,5.44,Bag,Regular
+SKU-10196,Cheese Item 196,Dairy,Cheese,14.4,Bag,Low Fat
+SKU-10197,Frozen Veg Item 197,Frozen Foods,Frozen Veg,19.33,Box,Non Fat
+SKU-10198,Biscuits Item 198,Snacks,Biscuits,17.52,Bag,Regular
+SKU-10199,Biscuits Item 199,Snacks,Biscuits,1.29,Box,Low Fat
+SKU-10200,Ice Cream Item 200,Frozen Foods,Ice Cream,9.92,Bag,Low Fat
+SKU-10201,Biscuits Item 201,Snacks,Biscuits,13.35,Bag,Non Fat
+SKU-10202,Biscuits Item 202,Snacks,Biscuits,19.13,Bottle,Non Fat
+SKU-10203,Fruits Item 203,Produce,Fruits,12.73,Box,Non Fat
+SKU-10204,Milk Item 204,Dairy,Milk,15.19,Bag,Regular
+SKU-10205,Cakes Item 205,Bakery,Cakes,4.16,Bag,Regular
+SKU-10206,Cakes Item 206,Bakery,Cakes,16.13,Bag,Low Fat
+SKU-10207,Cheese Item 207,Dairy,Cheese,3.77,Bottle,Low Fat
+SKU-10208,Chips Item 208,Snacks,Chips,4.23,Box,Non Fat
+SKU-10209,Fruits Item 209,Produce,Fruits,10.46,Bottle,Regular
+SKU-10210,Frozen Veg Item 210,Frozen Foods,Frozen Veg,13.12,Bag,Low Fat
+SKU-10211,Cakes Item 211,Bakery,Cakes,18.12,Bottle,Non Fat
+SKU-10212,Ice Cream Item 212,Frozen Foods,Ice Cream,9.39,Bag,Non Fat
+SKU-10213,Cheese Item 213,Dairy,Cheese,14.12,Bag,Low Fat
+SKU-10214,Frozen Veg Item 214,Frozen Foods,Frozen Veg,17.21,Box,Regular
+SKU-10215,Vegetables Item 215,Produce,Vegetables,11.92,Bottle,Low Fat
+SKU-10216,Cakes Item 216,Bakery,Cakes,6.22,Bottle,Non Fat
+SKU-10217,Cakes Item 217,Bakery,Cakes,16.82,Bag,Regular
+SKU-10218,Biscuits Item 218,Snacks,Biscuits,5.16,Box,Non Fat
+SKU-10219,Milk Item 219,Dairy,Milk,12.94,Bottle,Non Fat
+SKU-10220,Cakes Item 220,Bakery,Cakes,15.98,Box,Non Fat
+SKU-10221,Milk Item 221,Dairy,Milk,2.71,Bag,Low Fat
+SKU-10222,Fruits Item 222,Produce,Fruits,4.82,Bottle,Low Fat
+SKU-10223,Biscuits Item 223,Snacks,Biscuits,16.78,Bag,Low Fat
+SKU-10224,Cheese Item 224,Dairy,Cheese,16.28,Bag,Regular
+SKU-10225,Ice Cream Item 225,Frozen Foods,Ice Cream,17.34,Bottle,Non Fat
+SKU-10226,Vegetables Item 226,Produce,Vegetables,2.72,Bag,Regular
+SKU-10227,Milk Item 227,Dairy,Milk,9.64,Bottle,Non Fat
+SKU-10228,Cheese Item 228,Dairy,Cheese,16.63,Bag,Regular
+SKU-10229,Frozen Veg Item 229,Frozen Foods,Frozen Veg,1.48,Bottle,Low Fat
+SKU-10230,Chips Item 230,Snacks,Chips,13.31,Bottle,Low Fat
+SKU-10231,Cheese Item 231,Dairy,Cheese,3.22,Box,Regular
+SKU-10232,Cheese Item 232,Dairy,Cheese,3.21,Box,Non Fat
+SKU-10233,Frozen Veg Item 233,Frozen Foods,Frozen Veg,9.62,Bottle,Non Fat
+SKU-10234,Biscuits Item 234,Snacks,Biscuits,12.16,Bottle,Regular
+SKU-10235,Fruits Item 235,Produce,Fruits,16.84,Bottle,Low Fat
+SKU-10236,Milk Item 236,Dairy,Milk,14.12,Box,Low Fat
+SKU-10237,Fruits Item 237,Produce,Fruits,17.25,Box,Non Fat
+SKU-10238,Cheese Item 238,Dairy,Cheese,2.15,Bag,Regular
+SKU-10239,Cakes Item 239,Bakery,Cakes,2.74,Box,Non Fat
+SKU-10240,Chips Item 240,Snacks,Chips,1.96,Bag,Regular
+SKU-10241,Ice Cream Item 241,Frozen Foods,Ice Cream,2.3,Bottle,Regular
+SKU-10242,Chips Item 242,Snacks,Chips,16.45,Box,Low Fat
+SKU-10243,Ice Cream Item 243,Frozen Foods,Ice Cream,6.27,Box,Regular
+SKU-10244,Biscuits Item 244,Snacks,Biscuits,16.17,Box,Non Fat
+SKU-10245,Bread Item 245,Bakery,Bread,1.28,Box,Non Fat
+SKU-10246,Milk Item 246,Dairy,Milk,4.31,Box,Regular
+SKU-10247,Fruits Item 247,Produce,Fruits,15.17,Bag,Low Fat
+SKU-10248,Milk Item 248,Dairy,Milk,9.59,Box,Non Fat
+SKU-10249,Cakes Item 249,Bakery,Cakes,9.7,Box,Regular
+SKU-10250,Vegetables Item 250,Produce,Vegetables,9.1,Box,Low Fat
+SKU-10251,Fruits Item 251,Produce,Fruits,18.09,Bag,Non Fat
+SKU-10252,Ice Cream Item 252,Frozen Foods,Ice Cream,3.4,Bottle,Non Fat
+SKU-10253,Biscuits Item 253,Snacks,Biscuits,8.24,Bottle,Non Fat
+SKU-10254,Cheese Item 254,Dairy,Cheese,10.61,Bag,Regular
+SKU-10255,Bread Item 255,Bakery,Bread,9.17,Box,Low Fat
+SKU-10256,Cheese Item 256,Dairy,Cheese,8.58,Bottle,Regular
+SKU-10257,Cheese Item 257,Dairy,Cheese,6.94,Bag,Low Fat
+SKU-10258,Frozen Veg Item 258,Frozen Foods,Frozen Veg,2.28,Box,Regular
+SKU-10259,Fruits Item 259,Produce,Fruits,15.15,Bag,Regular
+SKU-10260,Chips Item 260,Snacks,Chips,12.14,Bottle,Non Fat
+SKU-10261,Milk Item 261,Dairy,Milk,8.81,Bottle,Low Fat
+SKU-10262,Cakes Item 262,Bakery,Cakes,12.41,Bag,Regular
+SKU-10263,Chips Item 263,Snacks,Chips,3.94,Bag,Regular
+SKU-10264,Cakes Item 264,Bakery,Cakes,17.06,Bag,Regular
+SKU-10265,Milk Item 265,Dairy,Milk,16.34,Bottle,Non Fat
+SKU-10266,Chips Item 266,Snacks,Chips,12.57,Bottle,Non Fat
+SKU-10267,Milk Item 267,Dairy,Milk,4.43,Bottle,Low Fat
+SKU-10268,Cheese Item 268,Dairy,Cheese,1.12,Box,Non Fat
+SKU-10269,Fruits Item 269,Produce,Fruits,3.7,Bottle,Regular
+SKU-10270,Bread Item 270,Bakery,Bread,8.15,Bag,Low Fat
+SKU-10271,Frozen Veg Item 271,Frozen Foods,Frozen Veg,6.92,Bag,Non Fat
+SKU-10272,Chips Item 272,Snacks,Chips,17.78,Box,Regular
+SKU-10273,Chips Item 273,Snacks,Chips,13.81,Bag,Low Fat
+SKU-10274,Vegetables Item 274,Produce,Vegetables,12.53,Bag,Low Fat
+SKU-10275,Ice Cream Item 275,Frozen Foods,Ice Cream,7.56,Box,Low Fat
+SKU-10276,Biscuits Item 276,Snacks,Biscuits,11.01,Bag,Regular
+SKU-10277,Frozen Veg Item 277,Frozen Foods,Frozen Veg,19.7,Box,Regular
+SKU-10278,Frozen Veg Item 278,Frozen Foods,Frozen Veg,18.96,Box,Low Fat
+SKU-10279,Cheese Item 279,Dairy,Cheese,3.28,Bag,Non Fat
+SKU-10280,Fruits Item 280,Produce,Fruits,3.45,Bottle,Non Fat
+SKU-10281,Frozen Veg Item 281,Frozen Foods,Frozen Veg,2.37,Bottle,Regular
+SKU-10282,Fruits Item 282,Produce,Fruits,9.74,Box,Low Fat
+SKU-10283,Biscuits Item 283,Snacks,Biscuits,11.89,Bottle,Non Fat
+SKU-10284,Vegetables Item 284,Produce,Vegetables,3.19,Box,Low Fat
+SKU-10285,Frozen Veg Item 285,Frozen Foods,Frozen Veg,16.81,Bag,Regular
+SKU-10286,Fruits Item 286,Produce,Fruits,5.62,Bottle,Low Fat
+SKU-10287,Chips Item 287,Snacks,Chips,8.52,Bag,Non Fat
+SKU-10288,Milk Item 288,Dairy,Milk,7.33,Box,Regular
+SKU-10289,Chips Item 289,Snacks,Chips,11.08,Box,Low Fat
+SKU-10290,Milk Item 290,Dairy,Milk,5.49,Box,Low Fat
+SKU-10291,Ice Cream Item 291,Frozen Foods,Ice Cream,12.45,Bottle,Regular
+SKU-10292,Frozen Veg Item 292,Frozen Foods,Frozen Veg,9.82,Bottle,Non Fat
+SKU-10293,Vegetables Item 293,Produce,Vegetables,17.42,Bottle,Low Fat
+SKU-10294,Frozen Veg Item 294,Frozen Foods,Frozen Veg,2.3,Bag,Non Fat
+SKU-10295,Cheese Item 295,Dairy,Cheese,12.24,Bag,Non Fat
+SKU-10296,Cakes Item 296,Bakery,Cakes,9.77,Box,Regular
+SKU-10297,Cheese Item 297,Dairy,Cheese,2.46,Box,Non Fat
+SKU-10298,Biscuits Item 298,Snacks,Biscuits,9.79,Bottle,Non Fat
+SKU-10299,Cakes Item 299,Bakery,Cakes,18.27,Bottle,Non Fat
+SKU-10300,Frozen Veg Item 300,Frozen Foods,Frozen Veg,12.5,Bottle,Regular
+SKU-10301,Cakes Item 301,Bakery,Cakes,2.97,Bag,Non Fat
+SKU-10302,Bread Item 302,Bakery,Bread,1.74,Bottle,Low Fat
+SKU-10303,Fruits Item 303,Produce,Fruits,7.91,Bag,Low Fat
+SKU-10304,Vegetables Item 304,Produce,Vegetables,13.9,Box,Non Fat
+SKU-10305,Milk Item 305,Dairy,Milk,7.26,Bottle,Non Fat
+SKU-10306,Vegetables Item 306,Produce,Vegetables,5.79,Bottle,Non Fat
+SKU-10307,Frozen Veg Item 307,Frozen Foods,Frozen Veg,2.55,Bottle,Regular
+SKU-10308,Cheese Item 308,Dairy,Cheese,19.39,Bottle,Non Fat
+SKU-10309,Fruits Item 309,Produce,Fruits,12.31,Box,Low Fat
+SKU-10310,Biscuits Item 310,Snacks,Biscuits,13.23,Bag,Regular
+SKU-10311,Chips Item 311,Snacks,Chips,13.27,Bag,Non Fat
+SKU-10312,Milk Item 312,Dairy,Milk,7.89,Box,Regular
+SKU-10313,Cheese Item 313,Dairy,Cheese,4.65,Box,Regular
+SKU-10314,Cakes Item 314,Bakery,Cakes,17.04,Box,Non Fat
+SKU-10315,Chips Item 315,Snacks,Chips,13.58,Bottle,Regular
+SKU-10316,Biscuits Item 316,Snacks,Biscuits,3.93,Box,Non Fat
+SKU-10317,Chips Item 317,Snacks,Chips,14.7,Box,Low Fat
+SKU-10318,Milk Item 318,Dairy,Milk,19.42,Bottle,Low Fat
+SKU-10319,Fruits Item 319,Produce,Fruits,11.15,Bag,Low Fat
+SKU-10320,Frozen Veg Item 320,Frozen Foods,Frozen Veg,13.89,Bottle,Low Fat
+SKU-10321,Vegetables Item 321,Produce,Vegetables,15.78,Bottle,Non Fat
+SKU-10322,Fruits Item 322,Produce,Fruits,16.52,Bottle,Regular
+SKU-10323,Milk Item 323,Dairy,Milk,13.18,Bag,Non Fat
+SKU-10324,Bread Item 324,Bakery,Bread,6.42,Box,Low Fat
+SKU-10325,Fruits Item 325,Produce,Fruits,16.79,Box,Regular
+SKU-10326,Vegetables Item 326,Produce,Vegetables,18.68,Bag,Regular
+SKU-10327,Vegetables Item 327,Produce,Vegetables,5.48,Box,Low Fat
+SKU-10328,Ice Cream Item 328,Frozen Foods,Ice Cream,7.06,Box,Non Fat
+SKU-10329,Milk Item 329,Dairy,Milk,3.61,Bag,Low Fat
+SKU-10330,Frozen Veg Item 330,Frozen Foods,Frozen Veg,9.52,Box,Regular
+SKU-10331,Cakes Item 331,Bakery,Cakes,5.1,Box,Non Fat
+SKU-10332,Biscuits Item 332,Snacks,Biscuits,3.11,Bag,Regular
+SKU-10333,Milk Item 333,Dairy,Milk,1.91,Bag,Non Fat
+SKU-10334,Biscuits Item 334,Snacks,Biscuits,2.19,Bag,Non Fat
+SKU-10335,Chips Item 335,Snacks,Chips,13.01,Bottle,Regular
+SKU-10336,Frozen Veg Item 336,Frozen Foods,Frozen Veg,9.16,Bottle,Low Fat
+SKU-10337,Frozen Veg Item 337,Frozen Foods,Frozen Veg,4.56,Bottle,Regular
+SKU-10338,Biscuits Item 338,Snacks,Biscuits,2.29,Bottle,Non Fat
+SKU-10339,Chips Item 339,Snacks,Chips,8.42,Bag,Regular
+SKU-10340,Vegetables Item 340,Produce,Vegetables,5.82,Box,Low Fat
+SKU-10341,Cakes Item 341,Bakery,Cakes,5.58,Bottle,Non Fat
+SKU-10342,Cakes Item 342,Bakery,Cakes,3.53,Bag,Non Fat
+SKU-10343,Milk Item 343,Dairy,Milk,16.78,Bottle,Low Fat
+SKU-10344,Fruits Item 344,Produce,Fruits,16.42,Box,Non Fat
+SKU-10345,Fruits Item 345,Produce,Fruits,6.58,Box,Regular
+SKU-10346,Cakes Item 346,Bakery,Cakes,18.73,Bottle,Low Fat
+SKU-10347,Biscuits Item 347,Snacks,Biscuits,5.81,Bottle,Regular
+SKU-10348,Cheese Item 348,Dairy,Cheese,17.38,Box,Non Fat
+SKU-10349,Cheese Item 349,Dairy,Cheese,3.37,Bag,Low Fat
+SKU-10350,Vegetables Item 350,Produce,Vegetables,18.0,Bag,Low Fat
+SKU-10351,Frozen Veg Item 351,Frozen Foods,Frozen Veg,14.15,Bag,Non Fat
+SKU-10352,Milk Item 352,Dairy,Milk,14.81,Box,Low Fat
+SKU-10353,Chips Item 353,Snacks,Chips,11.36,Bag,Regular
+SKU-10354,Cakes Item 354,Bakery,Cakes,13.56,Bag,Low Fat
+SKU-10355,Biscuits Item 355,Snacks,Biscuits,4.17,Bag,Low Fat
+SKU-10356,Fruits Item 356,Produce,Fruits,14.81,Bag,Non Fat
+SKU-10357,Vegetables Item 357,Produce,Vegetables,13.15,Box,Regular
+SKU-10358,Vegetables Item 358,Produce,Vegetables,10.75,Bottle,Non Fat
+SKU-10359,Ice Cream Item 359,Frozen Foods,Ice Cream,3.71,Bottle,Non Fat
+SKU-10360,Fruits Item 360,Produce,Fruits,3.4,Box,Non Fat
+SKU-10361,Cheese Item 361,Dairy,Cheese,8.27,Bottle,Regular
+SKU-10362,Chips Item 362,Snacks,Chips,13.9,Bag,Low Fat
+SKU-10363,Fruits Item 363,Produce,Fruits,11.9,Bottle,Low Fat
+SKU-10364,Vegetables Item 364,Produce,Vegetables,13.34,Box,Regular
+SKU-10365,Bread Item 365,Bakery,Bread,10.48,Bag,Non Fat
+SKU-10366,Cakes Item 366,Bakery,Cakes,15.72,Bottle,Low Fat
+SKU-10367,Frozen Veg Item 367,Frozen Foods,Frozen Veg,14.19,Bag,Regular
+SKU-10368,Bread Item 368,Bakery,Bread,17.2,Bag,Regular
+SKU-10369,Fruits Item 369,Produce,Fruits,16.4,Bag,Non Fat
+SKU-10370,Milk Item 370,Dairy,Milk,11.45,Bag,Low Fat
+SKU-10371,Ice Cream Item 371,Frozen Foods,Ice Cream,16.08,Bottle,Regular
+SKU-10372,Bread Item 372,Bakery,Bread,16.05,Box,Low Fat
+SKU-10373,Cakes Item 373,Bakery,Cakes,11.53,Bag,Low Fat
+SKU-10374,Chips Item 374,Snacks,Chips,12.63,Box,Regular
+SKU-10375,Cheese Item 375,Dairy,Cheese,19.99,Bottle,Low Fat
+SKU-10376,Biscuits Item 376,Snacks,Biscuits,15.61,Bottle,Regular
+SKU-10377,Frozen Veg Item 377,Frozen Foods,Frozen Veg,13.2,Bag,Low Fat
+SKU-10378,Biscuits Item 378,Snacks,Biscuits,3.44,Bottle,Non Fat
+SKU-10379,Chips Item 379,Snacks,Chips,15.59,Box,Low Fat
+SKU-10380,Chips Item 380,Snacks,Chips,16.8,Bottle,Regular
+SKU-10381,Milk Item 381,Dairy,Milk,4.08,Bottle,Regular
+SKU-10382,Cheese Item 382,Dairy,Cheese,17.07,Bag,Regular
+SKU-10383,Biscuits Item 383,Snacks,Biscuits,3.38,Bag,Non Fat
+SKU-10384,Chips Item 384,Snacks,Chips,10.55,Box,Non Fat
+SKU-10385,Chips Item 385,Snacks,Chips,4.25,Bottle,Non Fat
+SKU-10386,Biscuits Item 386,Snacks,Biscuits,17.01,Bottle,Regular
+SKU-10387,Bread Item 387,Bakery,Bread,1.86,Bottle,Non Fat
+SKU-10388,Milk Item 388,Dairy,Milk,15.57,Bag,Non Fat
+SKU-10389,Cakes Item 389,Bakery,Cakes,17.89,Bottle,Low Fat
+SKU-10390,Cheese Item 390,Dairy,Cheese,5.65,Bottle,Low Fat
+SKU-10391,Cheese Item 391,Dairy,Cheese,2.39,Box,Regular
+SKU-10392,Vegetables Item 392,Produce,Vegetables,10.2,Box,Low Fat
+SKU-10393,Chips Item 393,Snacks,Chips,6.94,Bottle,Low Fat
+SKU-10394,Cheese Item 394,Dairy,Cheese,3.48,Bag,Non Fat
+SKU-10395,Chips Item 395,Snacks,Chips,7.06,Bag,Regular
+SKU-10396,Cheese Item 396,Dairy,Cheese,5.71,Box,Regular
+SKU-10397,Cheese Item 397,Dairy,Cheese,17.42,Bag,Regular
+SKU-10398,Frozen Veg Item 398,Frozen Foods,Frozen Veg,18.74,Bottle,Low Fat
+SKU-10399,Ice Cream Item 399,Frozen Foods,Ice Cream,10.47,Bottle,Low Fat
+SKU-10400,Vegetables Item 400,Produce,Vegetables,10.45,Box,Low Fat
+SKU-10401,Biscuits Item 401,Snacks,Biscuits,19.37,Box,Non Fat
+SKU-10402,Milk Item 402,Dairy,Milk,1.96,Bag,Non Fat
+SKU-10403,Vegetables Item 403,Produce,Vegetables,11.2,Box,Low Fat
+SKU-10404,Frozen Veg Item 404,Frozen Foods,Frozen Veg,14.82,Bag,Low Fat
+SKU-10405,Cakes Item 405,Bakery,Cakes,1.97,Bottle,Regular
+SKU-10406,Cheese Item 406,Dairy,Cheese,2.4,Bottle,Low Fat
+SKU-10407,Biscuits Item 407,Snacks,Biscuits,16.68,Bottle,Non Fat
+SKU-10408,Chips Item 408,Snacks,Chips,3.44,Box,Low Fat
+SKU-10409,Cheese Item 409,Dairy,Cheese,11.6,Bag,Regular
+SKU-10410,Frozen Veg Item 410,Frozen Foods,Frozen Veg,10.5,Box,Regular
+SKU-10411,Frozen Veg Item 411,Frozen Foods,Frozen Veg,16.28,Bottle,Low Fat
+SKU-10412,Ice Cream Item 412,Frozen Foods,Ice Cream,7.23,Bottle,Low Fat
+SKU-10413,Frozen Veg Item 413,Frozen Foods,Frozen Veg,19.82,Bottle,Low Fat
+SKU-10414,Biscuits Item 414,Snacks,Biscuits,10.64,Bottle,Non Fat
+SKU-10415,Vegetables Item 415,Produce,Vegetables,10.02,Box,Low Fat
+SKU-10416,Milk Item 416,Dairy,Milk,19.62,Bottle,Low Fat
+SKU-10417,Cakes Item 417,Bakery,Cakes,6.05,Bottle,Non Fat
+SKU-10418,Chips Item 418,Snacks,Chips,14.71,Bottle,Low Fat
+SKU-10419,Frozen Veg Item 419,Frozen Foods,Frozen Veg,3.81,Bottle,Regular
+SKU-10420,Bread Item 420,Bakery,Bread,4.62,Bag,Low Fat
+SKU-10421,Fruits Item 421,Produce,Fruits,8.85,Box,Low Fat
+SKU-10422,Biscuits Item 422,Snacks,Biscuits,17.58,Bottle,Non Fat
+SKU-10423,Bread Item 423,Bakery,Bread,10.85,Bottle,Low Fat
+SKU-10424,Vegetables Item 424,Produce,Vegetables,6.96,Box,Low Fat
+SKU-10425,Biscuits Item 425,Snacks,Biscuits,11.38,Bottle,Non Fat
+SKU-10426,Cheese Item 426,Dairy,Cheese,4.65,Box,Low Fat
+SKU-10427,Biscuits Item 427,Snacks,Biscuits,5.27,Bag,Low Fat
+SKU-10428,Frozen Veg Item 428,Frozen Foods,Frozen Veg,7.02,Bag,Non Fat
+SKU-10429,Cheese Item 429,Dairy,Cheese,3.32,Bottle,Non Fat
+SKU-10430,Vegetables Item 430,Produce,Vegetables,16.55,Box,Low Fat
+SKU-10431,Cakes Item 431,Bakery,Cakes,19.15,Box,Low Fat
+SKU-10432,Vegetables Item 432,Produce,Vegetables,15.2,Box,Regular
+SKU-10433,Biscuits Item 433,Snacks,Biscuits,18.73,Bottle,Low Fat
+SKU-10434,Ice Cream Item 434,Frozen Foods,Ice Cream,12.7,Bottle,Regular
+SKU-10435,Ice Cream Item 435,Frozen Foods,Ice Cream,13.73,Bottle,Regular
+SKU-10436,Ice Cream Item 436,Frozen Foods,Ice Cream,2.9,Bag,Non Fat
+SKU-10437,Fruits Item 437,Produce,Fruits,13.94,Box,Regular
+SKU-10438,Chips Item 438,Snacks,Chips,8.73,Bag,Low Fat
+SKU-10439,Frozen Veg Item 439,Frozen Foods,Frozen Veg,7.1,Bottle,Regular
+SKU-10440,Bread Item 440,Bakery,Bread,11.17,Bottle,Regular
+SKU-10441,Frozen Veg Item 441,Frozen Foods,Frozen Veg,17.76,Box,Regular
+SKU-10442,Vegetables Item 442,Produce,Vegetables,4.54,Bottle,Low Fat
+SKU-10443,Bread Item 443,Bakery,Bread,6.67,Bottle,Regular
+SKU-10444,Cheese Item 444,Dairy,Cheese,9.63,Bottle,Non Fat
+SKU-10445,Biscuits Item 445,Snacks,Biscuits,17.9,Box,Non Fat
+SKU-10446,Vegetables Item 446,Produce,Vegetables,4.66,Box,Low Fat
+SKU-10447,Frozen Veg Item 447,Frozen Foods,Frozen Veg,13.32,Bottle,Regular
+SKU-10448,Cakes Item 448,Bakery,Cakes,16.02,Bottle,Non Fat
+SKU-10449,Ice Cream Item 449,Frozen Foods,Ice Cream,12.61,Bottle,Low Fat
+SKU-10450,Vegetables Item 450,Produce,Vegetables,2.65,Bottle,Regular
+SKU-10451,Ice Cream Item 451,Frozen Foods,Ice Cream,10.07,Box,Regular
+SKU-10452,Cheese Item 452,Dairy,Cheese,5.47,Bag,Low Fat
+SKU-10453,Milk Item 453,Dairy,Milk,5.97,Bag,Non Fat
+SKU-10454,Ice Cream Item 454,Frozen Foods,Ice Cream,13.69,Bag,Low Fat
+SKU-10455,Frozen Veg Item 455,Frozen Foods,Frozen Veg,14.04,Bottle,Low Fat
+SKU-10456,Cakes Item 456,Bakery,Cakes,7.98,Box,Regular
+SKU-10457,Frozen Veg Item 457,Frozen Foods,Frozen Veg,3.91,Bottle,Non Fat
+SKU-10458,Cheese Item 458,Dairy,Cheese,14.34,Bag,Non Fat
+SKU-10459,Ice Cream Item 459,Frozen Foods,Ice Cream,13.93,Bottle,Regular
+SKU-10460,Biscuits Item 460,Snacks,Biscuits,11.04,Bag,Regular
+SKU-10461,Chips Item 461,Snacks,Chips,2.17,Bottle,Non Fat
+SKU-10462,Ice Cream Item 462,Frozen Foods,Ice Cream,4.13,Bottle,Low Fat
+SKU-10463,Bread Item 463,Bakery,Bread,14.62,Bag,Regular
+SKU-10464,Biscuits Item 464,Snacks,Biscuits,16.37,Bag,Regular
+SKU-10465,Biscuits Item 465,Snacks,Biscuits,9.68,Box,Non Fat
+SKU-10466,Vegetables Item 466,Produce,Vegetables,14.74,Bag,Low Fat
+SKU-10467,Bread Item 467,Bakery,Bread,11.99,Box,Low Fat
+SKU-10468,Milk Item 468,Dairy,Milk,11.28,Box,Regular
+SKU-10469,Fruits Item 469,Produce,Fruits,6.45,Box,Regular
+SKU-10470,Vegetables Item 470,Produce,Vegetables,19.86,Bag,Low Fat
+SKU-10471,Vegetables Item 471,Produce,Vegetables,2.52,Bottle,Non Fat
+SKU-10472,Frozen Veg Item 472,Frozen Foods,Frozen Veg,3.25,Bottle,Low Fat
+SKU-10473,Chips Item 473,Snacks,Chips,14.83,Box,Regular
+SKU-10474,Cakes Item 474,Bakery,Cakes,9.8,Bottle,Non Fat
+SKU-10475,Vegetables Item 475,Produce,Vegetables,16.64,Box,Low Fat
+SKU-10476,Milk Item 476,Dairy,Milk,6.24,Bottle,Regular
+SKU-10477,Cakes Item 477,Bakery,Cakes,12.68,Box,Regular
+SKU-10478,Ice Cream Item 478,Frozen Foods,Ice Cream,2.92,Box,Low Fat
+SKU-10479,Chips Item 479,Snacks,Chips,5.65,Box,Low Fat
+SKU-10480,Fruits Item 480,Produce,Fruits,11.26,Box,Regular
+SKU-10481,Biscuits Item 481,Snacks,Biscuits,5.45,Bottle,Non Fat
+SKU-10482,Cheese Item 482,Dairy,Cheese,5.5,Box,Non Fat
+SKU-10483,Chips Item 483,Snacks,Chips,8.86,Bag,Regular
+SKU-10484,Chips Item 484,Snacks,Chips,12.89,Bag,Non Fat
+SKU-10485,Fruits Item 485,Produce,Fruits,19.47,Bottle,Non Fat
+SKU-10486,Vegetables Item 486,Produce,Vegetables,14.23,Bag,Regular
+SKU-10487,Cheese Item 487,Dairy,Cheese,4.49,Bottle,Low Fat
+SKU-10488,Ice Cream Item 488,Frozen Foods,Ice Cream,6.71,Bottle,Regular
+SKU-10489,Fruits Item 489,Produce,Fruits,11.69,Bag,Non Fat
+SKU-10490,Chips Item 490,Snacks,Chips,8.38,Bag,Regular
+SKU-10491,Milk Item 491,Dairy,Milk,18.52,Bag,Regular
+SKU-10492,Chips Item 492,Snacks,Chips,1.98,Bag,Non Fat
+SKU-10493,Chips Item 493,Snacks,Chips,17.6,Box,Non Fat
+SKU-10494,Chips Item 494,Snacks,Chips,10.11,Bag,Low Fat
+SKU-10495,Bread Item 495,Bakery,Bread,18.81,Bottle,Regular
+SKU-10496,Fruits Item 496,Produce,Fruits,14.22,Bottle,Regular
+SKU-10497,Fruits Item 497,Produce,Fruits,11.49,Bag,Low Fat
+SKU-10498,Vegetables Item 498,Produce,Vegetables,6.86,Bag,Non Fat
+SKU-10499,Vegetables Item 499,Produce,Vegetables,2.87,Bottle,Low Fat
